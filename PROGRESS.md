@@ -29,6 +29,7 @@ First Session Setup and the page build. Claude Code rows pass.
 
 ## Check results
 2026-12-25, verifier, commit 17e6391: D1–D5, N1, S1–S6 PASS; secrets PASS; database not applicable. S7–S9 are the builder's. Verdict: ready for the builder's checks.
+2026-12-25, builder on Deploy Preview: checks 1–5, 7, 8 (S1–S5, S8, S9) PASS; check 6 (S7) FAIL, no new message opens.
 [Rule: verifier and builder results with dates. Kept, never cleared.]
 
 ## Build decisions
