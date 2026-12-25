@@ -8,7 +8,7 @@
 **Last updated:** 2026-12-25 — page built
 **Live URL:** none yet [Rule: fill in after the first successful deploy]
 **First deploy:** not yet [Rule: the date the first pull request was merged with all builder checks passing]
-**Stage:** business logic and database [Rule: advance only by what exists. This tool has no database.]
+**Stage:** business logic (no database) [Rule: advance only by what exists.]
 
 ## Plan for this session
 Build lane, approved by the builder: build files, First Session Setup, the page and its documents, checks and verifier, pull request.
@@ -23,7 +23,6 @@ First Session Setup and the page build. Claude Code rows pass.
 [Rule: 3–5 lines, replaced each session.]
 
 ## Remaining work
-- [ ] Checks pass for this stage; verifier report pasted under Check results
 - [ ] First build only: builder connects the repo to a Netlify site (Branch to deploy: main)
 - [ ] Push the branch, confirm it, open the pull request and give the builder its link
 - [ ] Builder checks: the builder rows of docs/checks.md on the Deploy Preview; fix failures
@@ -31,7 +30,8 @@ First Session Setup and the page build. Claude Code rows pass.
 [Rule: completed items are absorbed into Current state. This list only shrinks.]
 
 ## Check results
-None yet. [Rule: verifier and builder results with dates. Kept, never cleared.]
+2026-12-25, verifier, commit 17e6391: D1–D5, N1, S1–S6 PASS; secrets PASS; database not applicable. S7–S9 are the builder's. Verdict: ready for the builder's checks.
+[Rule: verifier and builder results with dates. Kept, never cleared.]
 
 ## Build decisions
 - netlify.toml publishes `site/` only, so project documents are never served.
@@ -42,6 +42,7 @@ None yet. [Rule: verifier and builder results with dates. Kept, never cleared.]
 - Before suppliers get the link: replace sustainability-submissions@example.com and ehs-helpdesk@example.com with real addresses.
 - Before suppliers get the link: privacy contact to confirm a notice covers emailed contact details.
 - The questionnaire asks EcoVadis holders to paste a link in the file; the page asks them to email the scorecard.
+- supplier.compliance@the-corporate.com comes from the Code of Conduct; confirm the mailbox is monitored.
 - Netlify and GitHub account ownership not confirmed (assumed the builder's own).
 [Rule: one line each; remove when resolved.]
 
