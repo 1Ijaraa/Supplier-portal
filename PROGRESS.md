@@ -4,27 +4,25 @@
 > anything. Update it at every save point. Replace content — do not append.
 > History lives in git.
 
-**Session:** 0 — build not started
-**Last updated:** 2026-12-25 — by Project Governor, pre-build
+**Session:** 1
+**Last updated:** 2026-12-25 — page built
 **Live URL:** none yet [Rule: fill in after the first successful deploy]
 **First deploy:** not yet [Rule: the date the first pull request was merged with all builder checks passing]
 **Stage:** business logic and database [Rule: advance only by what exists. This tool has no database.]
 
 ## Plan for this session
-None yet. [Rule: state the lane, propose, write the approved plan here. Replaced each session.]
+Build lane, approved by the builder: build files, First Session Setup, the page and its documents, checks and verifier, pull request.
+[Rule: state the lane, propose, write the approved plan here. Replaced each session.]
 
 ## Current state
-Nothing built. Repo contains CLAUDE.md, PROGRESS.md, product-spec.md, intent.md, checks.md, .claude/settings.json.
+The portal page is built in site/ with the three documents and self-hosted fonts. docs/ holds the spec, intent note and checks; netlify.toml publishes site/. Not yet deployed.
 [Rule: what exists and works now, never what is planned.]
 
 ## Last session
-None.
+First Session Setup and the page build. Claude Code rows pass.
 [Rule: 3–5 lines, replaced each session.]
 
 ## Remaining work
-- [ ] First Session Setup: create docs/, move the spec, intent note and checks.md, write netlify.toml, commit
-- [ ] Builder: make the GitHub repository private, before the document files are committed
-- [ ] Build the portal page (spec Sections 8–10) with its three documents — then run its rows in docs/checks.md and the verifier
 - [ ] Checks pass for this stage; verifier report pasted under Check results
 - [ ] First build only: builder connects the repo to a Netlify site (Branch to deploy: main)
 - [ ] Push the branch, confirm it, open the pull request and give the builder its link
@@ -37,6 +35,7 @@ None yet. [Rule: verifier and builder results with dates. Kept, never cleared.]
 
 ## Build decisions
 - netlify.toml publishes `site/` only, so project documents are never served.
+- 2026-12-25: the builder chose to keep the repository public, so it holds the documents, spec and notes openly. This replaces the spec's "make private" step.
 [Rule: one line per decision not in the spec.]
 
 ## Known issues
