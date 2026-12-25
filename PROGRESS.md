@@ -15,7 +15,7 @@ Build lane, approved by the builder: build files, First Session Setup, the page 
 [Rule: state the lane, propose, write the approved plan here. Replaced each session.]
 
 ## Current state
-The portal page is built in site/ with the three documents and self-hosted fonts. docs/ holds the spec, intent note and checks; netlify.toml publishes site/. Not yet deployed.
+The portal page is built in site/ with the three documents and self-hosted fonts. docs/ holds the spec, intent note and checks; netlify.toml publishes site/. Not yet deployed. Netlify is connected; pull request https://github.com/1Ijaraa/Supplier-portal/pull/1 is open.
 [Rule: what exists and works now, never what is planned.]
 
 ## Last session
@@ -23,8 +23,6 @@ First Session Setup and the page build. Claude Code rows pass.
 [Rule: 3–5 lines, replaced each session.]
 
 ## Remaining work
-- [ ] First build only: builder connects the repo to a Netlify site (Branch to deploy: main)
-- [ ] Push the branch, confirm it, open the pull request and give the builder its link
 - [ ] Builder checks: the builder rows of docs/checks.md on the Deploy Preview; fix failures
 - [ ] Builder: merge the pull request and delete the branch → main deploys; send the site address
 [Rule: completed items are absorbed into Current state. This list only shrinks.]
