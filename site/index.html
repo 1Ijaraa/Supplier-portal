@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Supplier Sustainability Portal · The Corporate</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='20' text-anchor='middle' fill='%23fff'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="logo"><span aria-hidden="true">C</span> THE CORPORATE</p>
+      <p class="eyebrow">The Corporate · Supplier Engagement Programme 2026</p>
+      <h1>Supplier Sustainability Portal</h1>
+      <p class="intro">This is where our Tier 1 suppliers join our sustainability engagement programme: what we are asking, why it matters, and how to respond.</p>
+      <p class="actions">
+        <strong class="deadline">Please respond by 30 September 2027.</strong>
+        <a class="button" href="#route">Find your route</a>
+      </p>
+      <ul class="figures">
+        <li><span class="figure">690,000 <small>tCO2e</small></span> Total carbon footprint (2023)</li>
+        <li><span class="figure">71%</span> of it in Scope 3, our value chain</li>
+        <li><span class="figure">2045</span> Net-zero target year</li>
+        <li><span class="figure">500+</span> Tier 1 suppliers</li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="why" class="wrap">
+      <h2>Why we are asking</h2>
+      <p class="lead">We cannot reach our targets, or report on them, without our suppliers. This is the start of a shared journey, not a one-off audit.</p>
+      <div class="grid three">
+        <div>
+          <h3>Our value chain</h3>
+          <p>Around 71% of our footprint is created in our supply chain, not inside our own plants. Working with suppliers is our single largest lever.</p>
+        </div>
+        <div>
+          <h3>Our ambition</h3>
+          <p>We are committed to net-zero across our full value chain by 2045, and to cutting market-based emissions 50% by 2030 against our 2023 baseline.</p>
+        </div>
+        <div>
+          <h3>CSRD readiness</h3>
+          <p>Under the EU Corporate Sustainability Reporting Directive (CSRD), we report value-chain sustainability performance from the 2026 reporting cycle. We cannot report what we cannot see.</p>
+        </div>
+      </div>
+      <h3>Our priority themes</h3>
+      <dl class="grid three themes">
+        <div><dt>Climate</dt><dd>Value-chain emissions and reduction plans</dd></div>
+        <div><dt>Pollution</dt><dd>Substances of concern, including PFAS</dd></div>
+        <div><dt>Water</dt><dd>Water use and risk, especially in water-stressed areas</dd></div>
+        <div><dt>Circular economy</dt><dd>Waste, recycled content and critical raw materials</dd></div>
+        <div><dt>People</dt><dd>Human and labour rights</dd></div>
+        <div><dt>Governance</dt><dd>Responsible business conduct</dd></div>
+      </dl>
+      <p>Strong performers earn preferential standing, and we work with prioritised suppliers on joint improvement plans.</p>
+    </section>
+
+    <section id="how" class="wrap">
+      <h2>How it works: Smart Intake</h2>
+      <p class="lead">We recognise the work you have already done. Ask once, then partner.</p>
+      <div class="grid two">
+        <div class="card">
+          <h3>You hold a valid EcoVadis scorecard</h3>
+          <p>Issued within the last 12 months? Share it with us. You are exempt from the full assessment.</p>
+        </div>
+        <div class="card">
+          <h3>You do not</h3>
+          <p>Complete one structured assessment. Once, clearly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="route" class="wrap">
+      <h2>What you do now</h2>
+      <div id="question" hidden>
+        <p class="lead" id="question-text">Do you hold a valid EcoVadis scorecard issued within the last 12 months?</p>
+        <div class="choices" role="group" aria-labelledby="question-text">
+          <button type="button" class="button outline" data-answer="a" aria-pressed="false">Yes</button>
+          <button type="button" class="button outline" data-answer="b" aria-pressed="false">No</button>
+          <button type="button" class="reset" id="reset" hidden>Reset</button>
+        </div>
+      </div>
+      <p class="visually-hidden" role="status" id="status"></p>
+
+      <div class="grid two paths">
+        <article class="card path" id="path-a" aria-labelledby="path-a-title">
+          <p class="your-route" hidden>Your route</p>
+          <p class="eyebrow">Path A</p>
+          <h3 id="path-a-title">Share your EcoVadis scorecard</h3>
+          <ol>
+            <li>Get your current scorecard (issued within the last 12 months).</li>
+            <li>Email it, or its link, to us, with your company's legal name and registered country.</li>
+          </ol>
+          <p><a class="button" href="mailto:sustainability-submissions@example.com?subject=EcoVadis%20scorecard%20-%20%5Byour%20company%20name%5D">Email your scorecard</a></p>
+          <p class="address">sustainability-submissions@example.com</p>
+          <p>You do not need to complete the questionnaire.</p>
+        </article>
+
+        <article class="card path" id="path-b" aria-labelledby="path-b-title">
+          <p class="your-route" hidden>Your route</p>
+          <p class="eyebrow">Path B</p>
+          <h3 id="path-b-title">Complete the questionnaire</h3>
+          <ol>
+            <li>Download the Excel file.</li>
+            <li>Complete it offline with your team.</li>
+            <li>Email it back to us.</li>
+          </ol>
+          <p><a class="button" href="documents/the-corporate-supplier-questionnaire-2026.xlsx" download>Download the questionnaire (Excel)</a></p>
+          <p><a class="button outline" href="mailto:sustainability-submissions@example.com?subject=Supplier%20questionnaire%202026%20-%20%5Byour%20company%20name%5D">Email your completed questionnaire</a></p>
+          <p class="address">sustainability-submissions@example.com</p>
+          <p>Attach the file yourself before sending.</p>
+        </article>
+      </div>
+
+      <p class="note">A valid EcoVadis scorecard replaces the assessment only. Every Tier 1 supplier also needs a signed Supplier Code of Conduct on file (return the signed copy to <a href="mailto:supplier.compliance@the-corporate.com">supplier.compliance@the-corporate.com</a>), and we may ask you for a declaration on PFAS and other substances of concern.</p>
+    </section>
+
+    <section id="next" class="wrap">
+      <h2>What happens next</h2>
+      <ol class="grid four timeline">
+        <li><h3>Portal Launch</h3><p class="when">April 2027</p><p>The portal is shared and both routes open.</p></li>
+        <li><h3>Data Submission</h3><p class="when">Deadline 30 September 2027</p><p>You send your scorecard or completed questionnaire.</p></li>
+        <li><h3>Review &amp; Scoring</h3><p class="when">Q4 2027</p><p>Our EHS and Procurement teams review submissions and identify gaps.</p></li>
+        <li><h3>Partnership Plans</h3><p class="when">Q1 2028</p><p>We agree joint decarbonization and improvement plans with prioritised suppliers.</p></li>
+      </ol>
+    </section>
+
+    <section id="resources" class="wrap">
+      <h2>Resources</h2>
+      <ul class="grid three resources">
+        <li class="card"><a href="documents/the-corporate-supplier-code-of-conduct-2026.pdf">Supplier Code of Conduct</a><span>Version 3.0, PDF</span></li>
+        <li class="card"><a href="documents/the-corporate-global-environmental-policy.pdf">Global Environmental Policy</a><span>Version 3.1, PDF</span></li>
+        <li class="card"><a href="mailto:ehs-helpdesk@example.com">EHS help desk</a><span>ehs-helpdesk@example.com</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>The Corporate · Supplier Engagement Programme 2026</p>
+      <p>Confidential. Shared with The Corporate's Tier 1 suppliers for this programme. Please do not forward outside your organisation.</p>
+    </div>
+  </footer>
+</body>
+</html>
