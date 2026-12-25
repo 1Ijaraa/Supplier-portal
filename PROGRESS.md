@@ -23,7 +23,6 @@ First Session Setup and the page build. Claude Code rows pass.
 [Rule: 3–5 lines, replaced each session.]
 
 ## Remaining work
-- [ ] Builder checks: the builder rows of docs/checks.md on the Deploy Preview; fix failures
 - [ ] Builder: merge the pull request and delete the branch → main deploys; send the site address
 [Rule: completed items are absorbed into Current state. This list only shrinks.]
 
@@ -41,6 +40,7 @@ First Session Setup and the page build. Claude Code rows pass.
 - Before suppliers get the link: replace sustainability-submissions@example.com and ehs-helpdesk@example.com with real addresses.
 - Before suppliers get the link: privacy contact to confirm a notice covers emailed contact details.
 - The questionnaire asks EcoVadis holders to paste a link in the file; the page asks them to email the scorecard.
+- Check S7 fails on the builder's device: the email button opens no new message. Addresses are shown as text. Accepted by the builder 2026-12-25; no change made.
 - supplier.compliance@the-corporate.com comes from the Code of Conduct; confirm the mailbox is monitored.
 - Netlify and GitHub account ownership not confirmed (assumed the builder's own).
 [Rule: one line each; remove when resolved.]
